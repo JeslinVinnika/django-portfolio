@@ -1,0 +1,25 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Django database
+*.sqlite3
+
+# Secrets
+.env
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Generated files
+staticfiles/
+media/
+EOF
